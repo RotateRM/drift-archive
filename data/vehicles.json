@@ -1,0 +1,1713 @@
+{
+  "cars": [
+    {
+      "id": 2560,
+      "code": "AF4C",
+      "name": "4C (96018)",
+      "maker": "AlfaRomeo",
+      "enabled": false,
+      "image": "vehicles/cars/AF4C.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2048,
+      "code": "FD3SC",
+      "name": "幻気-7 (FD3S)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2049,
+      "code": "EK9C",
+      "name": "MONSTER CIVIC R (EK9)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2050,
+      "code": "AP1C",
+      "name": "S2000 GT1 (AP1)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2051,
+      "code": "JZA80C",
+      "name": "G-FORCE SUPRA (JZA80改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2052,
+      "code": "NA8CC",
+      "name": "ROADSTER C-SPEC (NA8C改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2053,
+      "code": "NA2C",
+      "name": "NSX-R GT (NA2)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2054,
+      "code": "FD3S6C",
+      "name": "FEED RX-7魔王号 (FD3S改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2055,
+      "code": "BNR34C",
+      "name": "MCR GT-R魔王号 (BNR34改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2056,
+      "code": "AP1C2",
+      "name": "J'S S2000 魔王号 (AP1改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 2057,
+      "code": "ZN6C",
+      "name": "MFG 86 GT (ZN6改)",
+      "maker": "COMPLETE",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 512,
+      "code": "EG6",
+      "name": "Civic SiR･Ⅱ (EG6)",
+      "maker": "HONDA",
+      "enabled": true,
+      "image": "vehicles/cars/EG6.png",
+      "versions": [
+        "1.12.00",
+        "1.40.00",
+        "2.40.00",
+        "2.41.00"
+      ],
+      "power": 5,
+      "corner": 9,
+      "drift": 2,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 513,
+      "code": "EK9",
+      "name": "CIVIC TYPE R (EK9)",
+      "maker": "HONDA",
+      "enabled": false,
+      "image": "vehicles/cars/EK9.png",
+      "versions": [
+        "1.20.00",
+        "2.20.00",
+        "2.21.00"
+      ],
+      "power": 7,
+      "corner": 10,
+      "drift": 2,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 514,
+      "code": "DC2",
+      "name": "INTEGRA TYPE R (DC2)",
+      "maker": "HONDA",
+      "enabled": false,
+      "image": "vehicles/cars/DC2.png",
+      "versions": [
+        "1.30.00"
+      ],
+      "power": 7,
+      "corner": 12,
+      "drift": 6,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 515,
+      "code": "AP1",
+      "name": "S2000 (AP1)",
+      "maker": "HONDA",
+      "enabled": false,
+      "image": "vehicles/cars/AP1.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 8,
+      "corner": 12,
+      "drift": 6,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 516,
+      "code": "NA1",
+      "name": "NSX (NA1)",
+      "maker": "HONDA",
+      "enabled": false,
+      "image": "vehicles/cars/NA1.png",
+      "versions": [
+        "1.15.00"
+      ],
+      "power": 10,
+      "corner": 12,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 517,
+      "code": "FL5",
+      "name": "CIVIC TYPE R (FL5)",
+      "maker": "HONDA",
+      "enabled": false,
+      "image": "vehicles/cars/FL5.png",
+      "versions": [
+        "2.40.00",
+        "3.32.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1792,
+      "code": "RPS13K",
+      "name": "SILEIGHTY",
+      "maker": "INITIALD",
+      "enabled": true,
+      "image": "vehicles/cars/RPS13K.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 7,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 768,
+      "code": "FC3S",
+      "name": "SAVANNA RX-7 ∞Ⅲ (FC3S)",
+      "maker": "MAZDA",
+      "enabled": true,
+      "image": "vehicles/cars/FC3S.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 8,
+      "corner": 11,
+      "drift": 7,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 769,
+      "code": "FD3S",
+      "name": "ε~fini RX-7 Type R (FD3S)",
+      "maker": "MAZDA",
+      "enabled": true,
+      "image": "vehicles/cars/FD3S.png",
+      "versions": [
+        "1.15.00",
+        "1.40.00",
+        "3.02.00",
+        "3.10.00"
+      ],
+      "power": 9,
+      "corner": 12,
+      "drift": 6,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 770,
+      "code": "SE3P",
+      "name": "RX-8 Type S (SE3P)",
+      "maker": "MAZDA",
+      "enabled": false,
+      "image": "vehicles/cars/SE3P.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 7,
+      "corner": 12,
+      "drift": 6,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 771,
+      "code": "NA6CE",
+      "name": "EUNOS ROADSTER (NA6CE)",
+      "maker": "MAZDA",
+      "enabled": false,
+      "image": "vehicles/cars/NA6CE.png",
+      "versions": [
+        "1.15.00"
+      ],
+      "power": 4,
+      "corner": 8,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 772,
+      "code": "NB8C",
+      "name": "ROADSTER RS (NB8C)",
+      "maker": "MAZDA",
+      "enabled": false,
+      "image": "vehicles/cars/NB8C.png",
+      "versions": [
+        "1.30.00 (+A)",
+        "2.21.00 Rev.1 (+A)"
+      ],
+      "power": 5,
+      "corner": 8,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 773,
+      "code": "FD3S6",
+      "name": "RX-7 Type RS (FD3S)",
+      "maker": "MAZDA",
+      "enabled": false,
+      "image": "vehicles/cars/FD3S6.png",
+      "versions": [
+        "2.20.00",
+        "2.21.00"
+      ],
+      "power": 10,
+      "corner": 12,
+      "drift": 7,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1280,
+      "code": "CE9A",
+      "name": "LANCER GSR Evolution Ⅲ (CE9A)",
+      "maker": "MITSUBISHI",
+      "enabled": true,
+      "image": "vehicles/cars/CE9A.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 9,
+      "corner": 9,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 1281,
+      "code": "CN9A",
+      "name": "LANCER RS EVOLUTION Ⅳ (CN9A)",
+      "maker": "MITSUBISHI",
+      "enabled": true,
+      "image": "vehicles/cars/CN9A.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 10,
+      "corner": 8,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1282,
+      "code": "CT9A9",
+      "name": "LANCER Evolution Ⅸ GSR (CT9A)",
+      "maker": "MITSUBISHI",
+      "enabled": false,
+      "image": "vehicles/cars/CT9A9.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 11,
+      "corner": 10,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1283,
+      "code": "CT9A7",
+      "name": "LANCER EVOLUTION Ⅶ GSR (CT9A)",
+      "maker": "MITSUBISHI",
+      "enabled": false,
+      "image": "vehicles/cars/CT9A7.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 10,
+      "corner": 10,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1284,
+      "code": "CZ4A",
+      "name": "LANCER EVOLUTION Ⅹ GSR (CZ4A)",
+      "maker": "MITSUBISHI",
+      "enabled": false,
+      "image": "vehicles/cars/CZ4A.png",
+      "versions": [
+        "1.60.00"
+      ],
+      "power": 11,
+      "corner": 10,
+      "drift": 4,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 1285,
+      "code": "CP9A5",
+      "name": "LANCER RS EVOLUTION Ⅴ (CP9A)",
+      "maker": "MITSUBISHI",
+      "enabled": false,
+      "image": "vehicles/cars/CP9A5.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 10,
+      "corner": 10,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 1286,
+      "code": "CP9A6T",
+      "name": "LANCER GSR EVOLUTION Ⅵ T.M.EDITION (CP9A)",
+      "maker": "MITSUBISHI",
+      "enabled": false,
+      "image": "vehicles/cars/CP9A6T.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 10,
+      "corner": 10,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 256,
+      "code": "BNR32",
+      "name": "SKYLINE GT-R V･specⅡ (BNR32)",
+      "maker": "NISSAN",
+      "enabled": true,
+      "image": "vehicles/cars/BNR32.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 11,
+      "corner": 6,
+      "drift": 4,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 257,
+      "code": "BNR34",
+      "name": "SKYLINE GT-R V･specⅡ Nür (BNR34)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/BNR34.png",
+      "versions": [
+        "3.10.00"
+      ],
+      "power": 12,
+      "corner": 8,
+      "drift": 4,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 258,
+      "code": "S13K",
+      "name": "SILVIA K's (S13)",
+      "maker": "NISSAN",
+      "enabled": true,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 7,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 259,
+      "code": "S14Q",
+      "name": "Silvia Q's (S14)",
+      "maker": "NISSAN",
+      "enabled": true,
+      "image": "vehicles/cars/S14Q.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 5,
+      "corner": 7,
+      "drift": 6,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 260,
+      "code": "S15",
+      "name": "Silvia spec-R (S15)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/S15.png",
+      "versions": [
+        "2.40.00",
+        "2.62.00 (+A)",
+        "3.20.00"
+      ],
+      "power": 8,
+      "corner": 8,
+      "drift": 8,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 261,
+      "code": "RPS13",
+      "name": "180SX TYPE Ⅱ (RPS13)",
+      "maker": "NISSAN",
+      "enabled": true,
+      "image": "vehicles/cars/RPS13.png",
+      "versions": [
+        "2.40.00"
+      ],
+      "power": 7,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 262,
+      "code": "Z33",
+      "name": "FAIRLADY Z Version S (Z33)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/Z33.png",
+      "versions": [
+        "1.20.00"
+      ],
+      "power": 9,
+      "corner": 8,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 263,
+      "code": "R35",
+      "name": "NISSAN GT-R NISMO (R35)",
+      "maker": "NISSAN",
+      "enabled": true,
+      "image": "vehicles/cars/R35.png",
+      "versions": [
+        "3.01.00",
+        "3.02.00",
+        "3.32.00"
+      ],
+      "power": 13,
+      "corner": 13,
+      "drift": 3,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 264,
+      "code": "ER34",
+      "name": "SKYLINE 25GT TURBO (ER34)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/ER34.png",
+      "versions": [
+        "1.12.00",
+        "1.15.00",
+        "1.30.00",
+        "3.02.00",
+        "3.10.00"
+      ],
+      "power": 9,
+      "corner": 8,
+      "drift": 8,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 265,
+      "code": "S30",
+      "name": "Fairlady Z (S30)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/S30.png",
+      "versions": [
+        "1.12.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 266,
+      "code": "RZ34",
+      "name": "FAIRLADY Z Version ST (RZ34)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/RZ34.png",
+      "versions": [
+        "1.70.00",
+        "2.10.00",
+        "2.20.00",
+        "2.40.00",
+        "2.41.00",
+        "2.80.00 Rev.1 (+A)"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 267,
+      "code": "R35T",
+      "name": "GT-R Premium edition T-spec (R35)",
+      "maker": "NISSAN",
+      "enabled": false,
+      "image": "vehicles/cars/R35T.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 2304,
+      "code": "P964T",
+      "name": "911Turbo3.6 (964)",
+      "maker": "PORSCHE",
+      "enabled": true,
+      "image": "vehicles/cars/P964T.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": ""
+    },
+    {
+      "id": 2305,
+      "code": "P982C",
+      "name": "718Cayman GTS (982)",
+      "maker": "PORSCHE",
+      "enabled": true,
+      "image": "vehicles/cars/P982C.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": ""
+    },
+    {
+      "id": 2306,
+      "code": "P991",
+      "name": "911 GT3 (991)",
+      "maker": "PORSCHE",
+      "enabled": true,
+      "image": "vehicles/cars/P991.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": ""
+    },
+    {
+      "id": 1024,
+      "code": "GC8S5",
+      "name": "IMPREZA WRX type R STi Version Ⅴ (GC8)",
+      "maker": "SUBARU",
+      "enabled": true,
+      "image": "vehicles/cars/GC8S5.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 10,
+      "corner": 10,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 1025,
+      "code": "GDBF",
+      "name": "IMPREZA WRX STI (GDBF)",
+      "maker": "SUBARU",
+      "enabled": false,
+      "image": "vehicles/cars/GDBF.png",
+      "versions": [
+        "1.60.00"
+      ],
+      "power": 11,
+      "corner": 10,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 1026,
+      "code": "GDBA",
+      "name": "IMPREZA WRX STi (GDBA)",
+      "maker": "SUBARU",
+      "enabled": false,
+      "image": "vehicles/cars/GDBA.png",
+      "versions": [
+        "1.61.00 Rev.1 (+B)",
+        "2.10.00"
+      ],
+      "power": 10,
+      "corner": 10,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 1027,
+      "code": "ZC6",
+      "name": "SUBARU BRZ S  (ZC6)",
+      "maker": "SUBARU",
+      "enabled": false,
+      "image": "vehicles/cars/ZC6.png",
+      "versions": [
+        "3.21.00 Rev.1 (+A)"
+      ],
+      "power": 7,
+      "corner": 10,
+      "drift": 7,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 1028,
+      "code": "S207CC",
+      "name": "STI S207 (VAB)",
+      "maker": "SUBARU",
+      "enabled": true,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": ""
+    },
+    {
+      "id": 1029,
+      "code": "ZD8",
+      "name": "BRZ S (ZD8)",
+      "maker": "SUBARU",
+      "enabled": false,
+      "image": "vehicles/cars/ZD8.png",
+      "versions": [
+        "2.80.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 1536,
+      "code": "EA11R",
+      "name": "Cappuccino (EA11R)",
+      "maker": "SUZUKI",
+      "enabled": false,
+      "image": "vehicles/cars/EA11R.png",
+      "versions": [
+        "1.12.00",
+        "2.40.00"
+      ],
+      "power": 3,
+      "corner": 12,
+      "drift": 7,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 1537,
+      "code": "ZC33S",
+      "name": "SWIFT Sport (ZC33S) ",
+      "maker": "SUZUKI",
+      "enabled": false,
+      "image": "vehicles/cars/ZC33S.png",
+      "versions": [
+        "1.50.00",
+        "2.20.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 1538,
+      "code": "DC51T",
+      "name": "CARRY KC (DC51T)",
+      "maker": "SUZUKI",
+      "enabled": false,
+      "image": "vehicles/cars/DC51T.png",
+      "versions": [
+        "3.02.00 Rev.1 (+A)"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 0,
+      "code": "AE86T",
+      "name": "SPRINTER TRUENO GT-APEX (AE86)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/AE86T.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 4,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 1,
+      "code": "AE86L",
+      "name": "COROLLA LEVIN GT-APEX (AE86)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/AE86L.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 4,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 2,
+      "code": "AE85L",
+      "name": "COROLLA LEVIN SR (AE85)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/AE85L.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 3,
+      "corner": 5,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 3,
+      "code": "SW20",
+      "name": "MR2 G-Limited (SW20)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/SW20.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 7,
+      "corner": 6,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 4,
+      "code": "SXE10",
+      "name": "ALTEZZA RS200 Z EDITION (SXE10)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/SXE10.png",
+      "versions": [
+        "1.30.00 (+A)"
+      ],
+      "power": 5,
+      "corner": 5,
+      "drift": 6,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 5,
+      "code": "ZZW30",
+      "name": "MR-S S EDITION (ZZW30)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/ZZW30.png",
+      "versions": [
+        "1.50.00",
+        "1.60.00",
+        "3.32.00 Rev.1 (+A)"
+      ],
+      "power": 5,
+      "corner": 7,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 6,
+      "code": "JZA80",
+      "name": "SUPRA RZ (JZA80)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/JZA80.png",
+      "versions": [
+        "3.20.00"
+      ],
+      "power": 11,
+      "corner": 7,
+      "drift": 5,
+      "layout": "HighSpeed",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 7,
+      "code": "ZN6",
+      "name": "86 GT (ZN6)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/ZN6.png",
+      "versions": [
+        "1.15.00",
+        "1.41.00",
+        "3.21.00 Rev.1 (+A)"
+      ],
+      "power": 7,
+      "corner": 9,
+      "drift": 8,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 8,
+      "code": "ZVW30",
+      "name": "PRIUS (ZVW30)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": null,
+      "corner": null,
+      "drift": null,
+      "layout": "",
+      "route": "",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 9,
+      "code": "AE86T2",
+      "name": "SPRINTER TRUENO 2door GT-APEX (AE86)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/AE86T2.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 4,
+      "corner": 7,
+      "drift": 8,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 10,
+      "code": "ST205",
+      "name": "CELICA GT-FOUR (ST205)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/ST205.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 9,
+      "corner": 7,
+      "drift": 5,
+      "layout": "Technical",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 11,
+      "code": "GRY",
+      "name": "GR YARIS 1st Edition RZ “High performance” （GXPA16）",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/GRY.png",
+      "versions": [
+        "1.00.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 12,
+      "code": "DB42",
+      "name": "GR SUPRA RZ (DB42)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/DB42.png",
+      "versions": [
+        "1.30.00",
+        "1.30.00 (+A)",
+        "1.40.00",
+        "1.41.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "AllRounder",
+      "defaultTuningStyle": "Pattern2"
+    },
+    {
+      "id": 13,
+      "code": "JZX100",
+      "name": "CHASER 2.5 TourerV (JZX100)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/JZX100.png",
+      "versions": [
+        "2.00.00",
+        "2.01.00",
+        "2.40.00",
+        "2.40.00 (+A)",
+        "2.41.00",
+        "2.62.00 (+A)"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "HillClimb",
+      "defaultTuningStyle": "Pattern3"
+    },
+    {
+      "id": 14,
+      "code": "ZN8",
+      "name": "GR86 RZ (ZN8)",
+      "maker": "TOYOTA",
+      "enabled": false,
+      "image": "vehicles/cars/ZN8.png",
+      "versions": [
+        "2.30.00",
+        "2.80.00 Rev.1 (+A)"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "Technical",
+      "route": "DownHill",
+      "defaultTuningStyle": "Pattern1"
+    },
+    {
+      "id": 15,
+      "code": "MXWH61",
+      "name": "PRIUS Z (MXWH61)",
+      "maker": "TOYOTA",
+      "enabled": true,
+      "image": "vehicles/cars/MXWH61.png",
+      "versions": [
+        "2.50.00"
+      ],
+      "power": 0,
+      "corner": 0,
+      "drift": 0,
+      "layout": "HighSpeed",
+      "route": "DownHill",
+      "defaultTuningStyle": ""
+    }
+  ],
+  "courses": [
+    {
+      "id": "AkinaLake",
+      "code": "AkinaLake",
+      "name": "秋名湖",
+      "displayIndex": 1,
+      "type": "LapCourse",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/AkinaLake.png",
+      "officialId": 0,
+      "overviewImage": "official/course-maps/0.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Hakone",
+      "code": "Hakone",
+      "name": "箱根",
+      "displayIndex": 2,
+      "type": "Touge",
+      "openSeason": 2,
+      "versions": [
+        "1.50.00"
+      ],
+      "image": "vehicles/courses/Hakone.png",
+      "officialId": 52,
+      "overviewImage": "official/course-maps/52.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Usui",
+      "code": "Usui",
+      "name": "碓氷",
+      "displayIndex": 3,
+      "type": "LapCourse",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Usui.png",
+      "officialId": 36,
+      "overviewImage": "official/course-maps/36.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Myogi",
+      "code": "Myogi",
+      "name": "妙義",
+      "displayIndex": 4,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Myogi.png",
+      "officialId": 4,
+      "overviewImage": "official/course-maps/4.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Akagi",
+      "code": "Akagi",
+      "name": "赤城",
+      "displayIndex": 5,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Akagi.png",
+      "officialId": 8,
+      "overviewImage": "official/course-maps/8.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Akina",
+      "code": "Akina",
+      "name": "秋名",
+      "displayIndex": 6,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Akina.png",
+      "officialId": 12,
+      "overviewImage": "official/course-maps/12.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Irohazaka",
+      "code": "Irohazaka",
+      "name": "いろは坂",
+      "displayIndex": 7,
+      "type": "Oneway",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Irohazaka.png",
+      "officialId": 16,
+      "overviewImage": "official/course-maps/16.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Coute101",
+      "code": "Coute101",
+      "name": "ヤビツ",
+      "displayIndex": 8,
+      "type": "Touge",
+      "openSeason": 3,
+      "versions": [
+        "2.30.00"
+      ],
+      "image": "vehicles/courses/Coute101.png",
+      "officialId": 76,
+      "overviewImage": "official/course-maps/76.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Momiji",
+      "code": "Momiji",
+      "name": "もみじライン",
+      "displayIndex": 9,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Momiji.png",
+      "officialId": 56,
+      "overviewImage": "official/course-maps/56.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Tsukuba",
+      "code": "Tsukuba",
+      "name": "筑波",
+      "displayIndex": 10,
+      "type": "MountainPass",
+      "openSeason": 2,
+      "versions": [
+        "1.40.00"
+      ],
+      "image": "vehicles/courses/Tsukuba.png",
+      "officialId": 20,
+      "overviewImage": "official/course-maps/20.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Happo",
+      "code": "Happo",
+      "name": "八方ヶ原",
+      "displayIndex": 11,
+      "type": "MountainPass",
+      "openSeason": 1,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "vehicles/courses/Happo.png",
+      "officialId": 24,
+      "overviewImage": "official/course-maps/24.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Sadamine",
+      "code": "Sadamine",
+      "name": "定峰",
+      "displayIndex": 12,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "1.20.00"
+      ],
+      "image": "vehicles/courses/Sadamine.png",
+      "officialId": 40,
+      "overviewImage": "official/course-maps/40.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Tsuchisaka",
+      "code": "Tsuchisaka",
+      "name": "土坂",
+      "displayIndex": 13,
+      "type": "MountainPass",
+      "openSeason": 1,
+      "versions": [
+        "1.30.00 (+A)"
+      ],
+      "image": "vehicles/courses/Tsuchisaka.png",
+      "officialId": 44,
+      "overviewImage": "official/course-maps/44.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Nagao",
+      "code": "Nagao",
+      "name": "長尾",
+      "displayIndex": 14,
+      "type": "Touge",
+      "openSeason": 2,
+      "versions": [
+        "1.60.00"
+      ],
+      "image": "vehicles/courses/Nagao.png",
+      "officialId": 28,
+      "overviewImage": "official/course-maps/28.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Nanamagari",
+      "code": "Nanamagari",
+      "name": "七曲り",
+      "displayIndex": 15,
+      "type": "Touge",
+      "openSeason": 3,
+      "versions": [
+        "2.00.00"
+      ],
+      "image": "vehicles/courses/Nanamagari.png",
+      "officialId": 60,
+      "overviewImage": "official/course-maps/60.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Tsubaki",
+      "code": "Tsubaki",
+      "name": "椿ライン",
+      "displayIndex": 16,
+      "type": "Touge",
+      "openSeason": 4,
+      "versions": [
+        "2.40.00"
+      ],
+      "image": "vehicles/courses/Tsubaki.png",
+      "officialId": 32,
+      "overviewImage": "official/course-maps/32.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "AkinaSnow",
+      "code": "AkinaSnow",
+      "name": "秋名(雪)",
+      "displayIndex": 17,
+      "type": "Touge",
+      "openSeason": 1,
+      "versions": [
+        "3.20.00"
+      ],
+      "image": "vehicles/courses/AkinaSnow.png",
+      "officialId": 48,
+      "overviewImage": "official/course-maps/48.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Gunsai",
+      "code": "Gunsai",
+      "name": "群サイ",
+      "displayIndex": 18,
+      "type": "MountainPass",
+      "openSeason": 3,
+      "versions": [
+        "2.10.00"
+      ],
+      "image": "vehicles/courses/Gunsai.png",
+      "officialId": 64,
+      "overviewImage": "official/course-maps/64.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Odawara",
+      "code": "Odawara",
+      "name": "小田原",
+      "displayIndex": 19,
+      "type": "LapCourseDiff",
+      "openSeason": 1,
+      "versions": [
+        "1.30.00"
+      ],
+      "image": "vehicles/courses/Odawara.png",
+      "officialId": 68,
+      "overviewImage": "official/course-maps/68.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "TsukubaSnow",
+      "code": "TsukubaSnow",
+      "name": "筑波(雪)",
+      "displayIndex": 20,
+      "type": "MountainPass",
+      "openSeason": 2,
+      "versions": [
+        "1.40.00"
+      ],
+      "image": "vehicles/courses/TsukubaSnow.png",
+      "officialId": 72,
+      "overviewImage": "official/course-maps/72.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "TsuchisakaSnow",
+      "code": "TsuchisakaSnow",
+      "name": "土坂(雪)",
+      "displayIndex": 21,
+      "type": "MountainPass",
+      "openSeason": 3,
+      "versions": [
+        "2.20.00"
+      ],
+      "image": "vehicles/courses/TsuchisakaSnow.png",
+      "officialId": 80,
+      "overviewImage": "official/course-maps/80.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Coute103",
+      "code": "Coute103",
+      "name": "真鶴",
+      "displayIndex": 22,
+      "type": "LapCourseDiff",
+      "openSeason": 4,
+      "versions": [
+        "2.71.00"
+      ],
+      "image": "vehicles/courses/Coute103.png",
+      "officialId": 84,
+      "overviewImage": "official/course-maps/84.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Coute104",
+      "code": "Coute104",
+      "name": "碓氷(雪)",
+      "displayIndex": 23,
+      "type": "LapCourse",
+      "openSeason": 5,
+      "versions": [
+        "Season 5 data (exact build not encoded)"
+      ],
+      "image": "",
+      "officialId": 88,
+      "overviewImage": "official/course-maps/88.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    }
+  ]
+}
