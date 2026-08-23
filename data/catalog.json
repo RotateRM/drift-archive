@@ -2,8 +2,8 @@
   "meta": {
     "title": "IDAC Archive",
     "generatedFrom": "IND_Complete_Item_Catalog_song_mappings_corrected.xlsx",
-    "itemCount": 7930,
-    "eventItemCount": 1676,
+    "itemCount": 7934,
+    "eventItemCount": 1680,
     "standardItemCount": 6254
   },
   "items": [
@@ -4056,6 +4056,66 @@
       "source": "DT_TitleData.json",
       "sourceUrl": "https://www.sega.jp/topics/detail/251204_5/",
       "image": "original-icons/6eccacdb5921-T_Com_SyogoPlate_096.png"
+    },
+    {
+      "scope": "event",
+      "section": "Collaboration events",
+      "event": "Music Stamp",
+      "eventCode": "MUSIC_STAMP",
+      "version": "1.50.00",
+      "type": "Song / music",
+      "id": "10",
+      "name": "Endless Seeker",
+      "compatibility": "",
+      "unlock": "Reward from the 2022 Music Stamp campaign",
+      "source": "Official SEGA Music Stamp post; reward ID confirmed by user and reward-master sequence",
+      "sourceUrl": "https://info-initialdac.sega.jp/2063/",
+      "image": "original-icons/28ff7e370287-T_Com_RewardIcon027.png"
+    },
+    {
+      "scope": "event",
+      "section": "Collaboration events",
+      "event": "Music Stamp",
+      "eventCode": "MUSIC_STAMP",
+      "version": "1.50.00",
+      "type": "Song / music",
+      "id": "11",
+      "name": "Fantastic World",
+      "compatibility": "",
+      "unlock": "Reward from the 2022 Music Stamp campaign",
+      "source": "Official SEGA Music Stamp post; reward ID inferred from the adjacent reward-master sequence",
+      "sourceUrl": "https://info-initialdac.sega.jp/2063/",
+      "image": "original-icons/28ff7e370287-T_Com_RewardIcon027.png"
+    },
+    {
+      "scope": "event",
+      "section": "Collaboration events",
+      "event": "Initial D 20th Anniversary",
+      "eventCode": "ANNIVERSARY_20TH",
+      "version": "1.20.00",
+      "type": "Song / music",
+      "id": "6",
+      "name": "Horse Power Desire",
+      "compatibility": "",
+      "unlock": "Original reward from the 2021-12 play-stamp campaign; revived in the 2022-11 BGM play-stamp campaign",
+      "source": "Official SEGA play-stamp posts; reward ID inferred from the exported reward sequence",
+      "sourceUrl": "https://info-initialdac.sega.jp/1259/",
+      "image": "original-icons/28ff7e370287-T_Com_RewardIcon027.png"
+    },
+    {
+      "scope": "event",
+      "section": "Collaboration events",
+      "event": "Initial D 20th Anniversary",
+      "eventCode": "ANNIVERSARY_20TH",
+      "version": "1.20.00",
+      "type": "Song / music",
+      "id": "7",
+      "name": "TOFU CONNECTION",
+      "compatibility": "",
+      "unlock": "Original reward from the 2021-12 play-stamp campaign; revived in the 2022-11 BGM play-stamp campaign",
+      "source": "Official SEGA play-stamp posts; reward ID inferred from the exported reward sequence",
+      "sourceUrl": "https://info-initialdac.sega.jp/1259/",
+      "image": "original-icons/28ff7e370287-T_Com_RewardIcon027.png"
     },
     {
       "scope": "event",
