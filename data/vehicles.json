@@ -741,7 +741,7 @@
     {
       "id": 267,
       "code": "R35T",
-      "name": "GT-R Premium edition T-spec (R35)",
+      "name": "NISSAN GT-R Premium edition T-spec (R35)",
       "maker": "NISSAN",
       "enabled": false,
       "image": "vehicles/cars/R35T.png",
@@ -1702,6 +1702,26 @@
       "image": "",
       "officialId": 88,
       "overviewImage": "official/course-maps/88.webp",
+      "forward": true,
+      "backward": true,
+      "dry": true,
+      "rain": true,
+      "day": true,
+      "night": true
+    },
+    {
+      "id": "Coute102",
+      "code": "Coute102",
+      "name": "秋名(雨)",
+      "displayIndex": 24,
+      "type": "Touge",
+      "openSeason": 5,
+      "versions": [
+        "1.00.00"
+      ],
+      "image": "",
+      "officialId": null,
+      "overviewImage": "",
       "forward": true,
       "backward": true,
       "dry": true,
